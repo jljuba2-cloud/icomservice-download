@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#2f6fed">
-<meta name="description" content="춘천 아이컴서비스 원격지원 — 명령 복사 한 번으로 설치. 010-7390-3507">
+<meta name="description" content="춘천 아이컴서비스 원격지원 — Windows 고객용 v68 다운로드. 010-7390-3507">
 <title>춘천 아이컴서비스 원격지원 — 다운로드</title>
 <style>
   :root {
@@ -219,14 +219,20 @@
 <div class="wrap">
 
   <div class="hero">
-    <div class="badge">B20261123-V67</div>
+    <div class="badge">B20261202-V68</div>
     <h1>춘천 아이컴서비스<br>원격지원</h1>
-    <p>전화 한 통이면, 복사 한 번으로 바로 도와드립니다</p>
+    <p>Windows 고객용 원격지원 프로그램을 다운로드하세요.</p>
   </div>
 
   <div class="card quick">
-    <span class="pill">가장 간단 · 경고 없음</span>
-    <h2>① 명령 복사로 설치</h2>
+    <h2>① 고객용 v68 다운로드</h2>
+    <a class="dl safe" href="https://github.com/jljuba2-cloud/icomservice-download/raw/main/%EC%95%84%EC%9D%B4%EC%BB%B4%20%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90%20%EA%B3%A0%EA%B0%9D%EC%9A%A9%20v68.exe" download>⬇ 고객용 v68 다운로드 (EXE)</a>
+    <p class="hint">아이컴 원격지원 고객용 v68.exe · 약 15.2MB · Windows 10/11</p>
+  </div>
+
+  <div class="card">
+    <h2>이전 버전 v67</h2>
+    <p class="hint">아래 명령 복사와 ZIP은 이전 버전입니다.</p>
     <p class="lead">아래 <b>[명령 복사]</b>를 누르면 설치 명령이 복사되고
     <b>3단계 안내 창</b>이 바로 뜹니다.<br>
     안내대로 <b>윈도우 키 + R</b> → <b>Ctrl+V</b> → <b>Enter</b>만 누르면 설치가 시작됩니다.</p>
@@ -234,16 +240,16 @@
     <code id="installcmd" class="cmd">cmd /c curl.exe -L --fail -sS -o "%TEMP%\icom-v67.zip" https://raw.githubusercontent.com/jljuba2-cloud/icomservice-download/main/%EC%95%84%EC%9D%B4%EC%BB%B4%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90.zip &amp;&amp; tar -xf "%TEMP%\icom-v67.zip" -C "%LOCALAPPDATA%" &amp;&amp; "%LOCALAPPDATA%\아이컴 원격지원 고객용.exe"</code>
     <button class="dl safe" type="button" id="copyBtn" onclick="copyInstallCmd(this)">📋 명령 복사</button>
     <p class="hint">복사한 뒤 <b>Windows + R</b> → <b>Ctrl+V</b> → <b>Enter</b></p>
-    <p class="hint">보안 프로그램이 명령을 막으면 아래 <b>EXE / ZIP</b>을 사용하세요.</p>
+    <p class="hint">최신 버전은 위의 <b>[고객용 v68 다운로드]</b>에서 받을 수 있습니다.</p>
 
     <div class="alt-dl">
-      <p class="alt-title">또는 파일로 직접 받기</p>
+      <p class="alt-title">이전 버전 파일 받기</p>
 
-      <a class="dl secondary" href="https://github.com/jljuba2-cloud/icomservice-download/raw/main/%EC%95%84%EC%9D%B4%EC%BB%B4%20%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90%20%EA%B3%A0%EA%B0%9D%EC%9A%A9.exe" download>⬇ 실행파일(EXE) 다운로드</a>
+      <a class="dl secondary" href="https://github.com/jljuba2-cloud/icomservice-download/raw/main/%EC%95%84%EC%9D%B4%EC%BB%B4%20%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90%20%EA%B3%A0%EA%B0%9D%EC%9A%A9.exe" download>⬇ v67 실행파일(EXE) 다운로드</a>
       <p class="hint">약 14.1MB · Windows 10/11<br>
       SmartScreen 경고가 한 번 뜨면 <b>[추가 정보] → [실행]</b>을 누르세요.</p>
 
-      <a class="dl secondary" href="https://github.com/jljuba2-cloud/icomservice-download/raw/main/%EC%95%84%EC%9D%B4%EC%BB%B4%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90.zip" download>⬇ 압축파일(ZIP) 다운로드</a>
+      <a class="dl secondary" href="https://github.com/jljuba2-cloud/icomservice-download/raw/main/%EC%95%84%EC%9D%B4%EC%BB%B4%EC%9B%90%EA%B2%A9%EC%A7%80%EC%9B%90.zip" download>⬇ v67 압축파일(ZIP) 다운로드</a>
       <p class="hint">압축을 풀고 안의 <b>아이컴 원격지원 고객용.exe</b>를 실행하세요.<br>
       ZIP SHA256 <span class="hash-inline">9E73E346C3D9607BF4AF14C6C91EAFF4FC0CCBB8D8B0A6F91AD5BBCDB3E8F5D1</span></p>
     </div>
@@ -322,11 +328,13 @@
 
   <div class="card soft">
     <h2>파일이 맞는지 확인</h2>
+    <p class="small">아이컴 원격지원 고객용 v68.exe의 SHA256입니다.</p>
+    <div class="hash">5558B7CB41CC994921874FAFEC4920A043B73B46698A9323521B3AECAA382E9F</div>
     <p class="small">아이컴 원격지원 고객용.exe의 SHA256입니다.</p>
     <div class="hash">55EA9C0C44A92E70B513347A221A1529159B358129130A2C9BFC5869CD83369B</div>
     <p class="small">압축파일(ZIP)의 SHA256입니다.</p>
     <div class="hash">9E73E346C3D9607BF4AF14C6C91EAFF4FC0CCBB8D8B0A6F91AD5BBCDB3E8F5D1</div>
-    <p class="small"><a href="SHA256.txt" target="_blank" rel="noopener">SHA256.txt 열기</a> · 빌드 B20261123-V67</p>
+    <p class="small"><a href="SHA256.txt" target="_blank" rel="noopener">SHA256.txt 열기</a> · 빌드 B20261202-V68</p>
   </div>
 
   <div class="card tel-card">
